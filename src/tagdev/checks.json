@@ -1,0 +1,13 @@
+{
+  "_comment": "标签跑数 SQL 检查配置。review_sql(config=...) 覆盖默认值。亿级表清单随 incidents 积累扩充。",
+  "large_tables": [
+    "dwd_base.t_sipo_patent_copyright",
+    "dwd_base.t_sipo_patent_info"
+  ],
+  "patent_copyright_table": "dwd_base.t_sipo_patent_copyright",
+  "patent_copyright_current_owner_role": "当前专利权人",
+  "temp_schema": "x_process_tmp",
+  "result_table_pattern": "tmp_t_label_value_week_inc",
+  "groupby_dedup_threshold": 3,
+  "v_date_param": "${v_date}"
+}
